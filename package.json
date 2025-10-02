@@ -1,0 +1,13 @@
+{
+  "name": "comp3123_labtest1",
+  "version": "1.0.0",
+  "description": "COMP3123 Lab Test 1 - Full Stack Development I",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["javascript", "es6", "promises", "nodejs"],
+  "author": "Student",
+  "license": "MIT"
+}
